@@ -64,12 +64,5 @@
           password: password
     
 
-- ⚙️ Clients:
-    - ALPH4:
-       href: https://example.com
-       ping: https://example.com
 
-    - lrunners:
-       href: https://lrunners.co.uk
-       ping: https://lrunners.co.uk
       
