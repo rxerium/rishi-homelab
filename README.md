@@ -151,3 +151,9 @@ Things to add to this readme:
   - [ ] Documentation
   - [ ] Task / project management
 - [ ] Future projects/ideas
+
+
+
+# Contact
+
+If you have any questions feel free to reach out to me on [Signal]([contact removed]) or via email: [contact removed].
