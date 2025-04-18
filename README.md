@@ -156,4 +156,6 @@ Things to add to this readme:
 
 # Contact
 
-If you have any questions feel free to reach out to me on [Signal]([contact removed]) or via email: [contact removed].
+If you have any questions please do reach out to me via [Signal]([contact removed]) or via email: [contact removed].
+
+*If you'd like to support my work, feel free to donate via [Buy Me a Coffee](buymeacoffee.com/rxerium) — your support means a lot and is truly appreciated!*
